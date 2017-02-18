@@ -18,8 +18,15 @@
 ### or
     python3 bot.py
 
-Log in to your account and run the script again. Select acc from menu
-You're in console!
+![Log in to your account](https://ilyantx.com/github-hcbpy/git-auth.png)
+### After you were logged in, run script again and select your account
+![Select your account](https://ilyantx.com/github-hcbpy/select-menu.png)
+### And start Long Pooling thread (you can also do it running script with -L arg)
+![Start long pool thread](https://ilyantx.com/github-hcbpy/lp-start.png)
+### You must see this:
+![You must see this](https://ilyantx.com/github-hcbpy/lp-started.png)
+### To check that everything is working properly, please send a message with the text "Ping" on account
+### You'll see "OK"
 
 ***
 
