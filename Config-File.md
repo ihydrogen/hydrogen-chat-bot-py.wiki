@@ -9,8 +9,8 @@ The config syntax:
 #
 The following fields can be configured:
 ## Typing
-* typing: bool - enables typing mode
-* read before typing: bool - mark message as read before typing
+* typing: bool - enable typing mode
+* read before typing: bool - mark incoming message as read before typing
 * typing speed from: int - start point of typing duration
 * typing speed to: int - end point of typing duration
 * typing static: bool - use only "typing speed to" for typing duration
