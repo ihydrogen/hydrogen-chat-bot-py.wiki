@@ -26,3 +26,7 @@ If you want to set typing duration to 5 seconds, use this config:
 #
     typing speed to -> 5
     typing static -> true
+#
+If you want to disable typing and send messages instantly, use this config:
+#
+    typing -> false
