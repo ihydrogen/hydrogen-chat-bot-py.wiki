@@ -26,6 +26,7 @@ If you want to set random typing duration from 2 seconds to 5 seconds, use this 
 If you want to set typing duration to 5 seconds, use this config:
 #
     typing -> true
+    typing speed from -> 5
     typing speed to -> 5
     typing static -> true
 #
