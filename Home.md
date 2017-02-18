@@ -2,7 +2,7 @@
 
 ## Setting up bot
 
-## Note: You must have python3, python3-pip, git installed in your system!
+### Note: You must have python3, python3-pip, git installed in your system!
 ### On Ubuntu you can install it using:
     sudo apt-get install -y python3 python3-pip git
 
