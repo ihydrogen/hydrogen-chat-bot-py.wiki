@@ -27,6 +27,7 @@
 ![You must see this](https://ilyantx.com/github-hcbpy/lp-started.png)
 ### To check that everything is working properly, please send a message with the text "Ping" on account
 ### You'll see "OK"
+![You must see this](https://ilyantx.com/github-hcbpy/send-test.png)
 
 ***
 
