@@ -23,6 +23,7 @@ When incoming message processing, bot execute *.py files in /modules directory u
 Create new python file in /modules directory. e.g. /modules/my_test_module.py
 #
 In linux you can create file by this command:
+
     touch modules/my_test_module.py
 #
 OK, the next step is define required fields.
