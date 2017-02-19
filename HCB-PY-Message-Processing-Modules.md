@@ -68,6 +68,7 @@ Now, all code:
 Now, check our module: start bot using ./bot.py -L -n 0
 * -L - start long pool thread on account select
 * -n 0 - force select first account in list (if you are not authorized, don't do this)
+
 #
 When bot console is loaded, type the following code:
 #
