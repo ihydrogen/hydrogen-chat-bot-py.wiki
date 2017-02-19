@@ -1,7 +1,7 @@
 
 When incoming message processing, bot execute *.py files in /modules directory until entry method of some module will return text of message that need to send to incoming message sender
 #
-## Creating a test module
+## Creating a example module
 ### Each module must have name. version and author fields. They can be defined by following code:
 #
     module_name = "Name of the module"
