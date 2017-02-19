@@ -42,11 +42,11 @@ If you wish, you can define description of module or change entry point from def
 OK, now let's create a entry func.
 #
     def main(message, lpthread):
-        if not message.is_out() and message.body.lower() == 'Hello':
+        if not message.is_out() and message.body.lower() == 'hello':
             return "World!"
 #
 * if not message.is_out() - check if message is incoming
-* and message.body.lower() == 'Hello' - check if low case of body is equal to 'Hello'
+* and message.body.lower() == 'hello' - check if low case of body is equal to 'Hello'
 * return "World!" - tell bot send to peer message with text "World!"
 
 #
@@ -61,10 +61,26 @@ Now, all code:
     # module_entry = "main"
 
     def main(message, lpthread):
-        if not message.is_out() and message.body.lower() == 'Hello':
+        if not message.is_out() and message.body.lower() == 'hello':
             return "World!"
 
 #
+Now, check our module: start bot using ./bot.py -L -n 0
+* -L - start long pool thread on account select
+* -n 0 - force select first account in list (if you are not authorized, don't do this)
+#
+When bot console is loaded, type the following code:
 
-
+    modules info my_test_module
+#
+    [Sun Feb 19 03:46:21 2017] Василий Пупкин >> modules info my_test_module
+    [Sun Feb 19 03:47:22 2017] Module 'My Hello world Module!': '0.0.1' [Write your name here] - This is Description of my Hello world module! I love python!
+#
+If you see this in your console, then all is fine. Now try to send message with text "Hello" to your bot account
+#
+    [Sun Feb 19 03:51:25 2017] Илья Трубников started typing...
+    [Sun Feb 19 03:51:28 2017] [LP] [Василий Пупкин] <- [63337961]: Hello
+    [Sun Feb 19 03:51:28 2017] [LP] [Василий Пупкин] -> [63337961]: World!
+#
+Our module is working.
     
