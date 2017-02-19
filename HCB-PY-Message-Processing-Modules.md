@@ -73,7 +73,7 @@ Now, check our module: start bot using ./bot.py -L -n 0
 When bot console is loaded, type the following code:
 #
 
-    \>\> modules info my_test_module
+    >> modules info my_test_module
 
 #
 
