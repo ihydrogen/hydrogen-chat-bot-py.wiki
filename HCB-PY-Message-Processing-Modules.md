@@ -47,7 +47,7 @@ OK, now let's create a entry func.
 #
 * if not message.is_out() - check if message is incoming
 * and message.body,lower() == 'Hello' - check if low case of body is equal to 'Hello'
-* tell bot send to peer message with text "World!"
+* return "World!" - tell bot send to peer message with text "World!"
 
 #
 Now, all code:
