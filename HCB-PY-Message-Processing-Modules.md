@@ -70,8 +70,10 @@ Now, check our module: start bot using ./bot.py -L -n 0
 * -n 0 - force select first account in list (if you are not authorized, don't do this)
 #
 When bot console is loaded, type the following code:
+#
 
-    modules info my_test_module
+    >> modules info my_test_module
+
 #
     [Sun Feb 19 03:46:21 2017] Василий Пупкин >> modules info my_test_module
     [Sun Feb 19 03:47:22 2017] Module 'My Hello world Module!': '0.0.1' [Write your name here] - This is Description of my Hello world module! I love python!
