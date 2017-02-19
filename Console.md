@@ -5,9 +5,9 @@ You can do following things:
 #
 ### Message Processing Modules
 
-    modules info "MODULE NAME" - get info about module with name "MODULE NAME"
+    modules info "MODULE NAME" - get info about module with filename "MODULE NAME" (WITHOUT .py)
     modules info -a - get info about all enabled modules
-    modules (un)load (MODULE NAME) - (un)load module with name "MODULE NAME"
+    modules (un)load (MODULE NAME) - (un)load module with filename "MODULE NAME" (WITHOUT .py)
     modules (un)load -a - (un)load all modules
 #
 ### Long pool thread control
