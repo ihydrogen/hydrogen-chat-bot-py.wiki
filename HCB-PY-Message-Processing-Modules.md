@@ -50,6 +50,8 @@ OK, now let's create a entry func.
 
 #
 Now, all code:
+#
+
     module_name = "My Hello world Module!"
     module_version = "0.0.1"
     module_author = "Write your name here"
