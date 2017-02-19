@@ -42,11 +42,11 @@ If you wish, you can define description of module or change entry point from def
 OK, now let's create a entry func.
 #
     def main(message, lpthread):
-        if not message.is_out() and message.body,lower() == 'Hello':
+        if not message.is_out() and message.body.lower() == 'Hello':
             return "World!"
 #
 * if not message.is_out() - check if message is incoming
-* and message.body,lower() == 'Hello' - check if low case of body is equal to 'Hello'
+* and message.body.lower() == 'Hello' - check if low case of body is equal to 'Hello'
 * return "World!" - tell bot send to peer message with text "World!"
 
 #
@@ -61,7 +61,7 @@ Now, all code:
     # module_entry = "main"
 
     def main(message, lpthread):
-        if not message.is_out() and message.body,lower() == 'Hello':
+        if not message.is_out() and message.body.lower() == 'Hello':
             return "World!"
 
 #
