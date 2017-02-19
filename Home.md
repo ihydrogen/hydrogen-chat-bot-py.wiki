@@ -40,6 +40,7 @@
 ### To fix you need to install vk api wrapper for python using command:
     pip3 install vk
 
+#
     ImportError: No module named 'termcolor'
 ### install this package:
     pip3 install termcolor
