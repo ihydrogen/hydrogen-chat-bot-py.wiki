@@ -4,8 +4,8 @@
 
 ### Note: You must have python3, python3-pip, git and project requirements installed in your system!
 ### On Ubuntu you can install it using:
-    sudo apt-get install -y python3 python3-pip git
-    pip3 install -r requirements.txt
+    $ sudo apt-get install -y python3 python3-pip git
+    $ sudo pip3 install -r requirements.txt
 
 ### To Set up just clone it from Github using following command:
     git clone https://github.com/ihydrogen/hydrogen-chat-bot-py.git
