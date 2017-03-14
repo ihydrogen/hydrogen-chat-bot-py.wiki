@@ -29,6 +29,7 @@ You can do following things:
     exit - exit(0)
     info - show information
     log - print all log (or use 'log "NUMBER"' to print last "NUMBER" log messages)
+    sendmsg [ID] [TEXT...] - send vk message
 #
 
 All these commands you can find in [/consile/](https://github.com/ihydrogen/hydrogen-chat-bot-py/tree/master/console) directory
